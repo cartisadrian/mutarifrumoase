@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transport Marfă Oradea & Oriunde în Țară | MutăriFrumoase.ro</title>
+  <meta name="description" content="Transport marfă, electrocasnice, mobilier nou sau paleți în Oradea și pe orice rută din România. Disponibilitate rapidă la 0742 521 689.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="logo">Mutări<span>Frumoase</span>.ro</a>
+    <nav>
+      <a href="index.html">Acasă</a>
+      <a href="mutari.html">Mutări</a>
+      <a href="transport.html" class="active">Transport Marfă</a>
+      <a href="debarasare.html">Debarasare Oradea</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Transport Marfă în Oradea și Oriunde în România</h1>
+  <p>Ai cumpărat mobilă sau electrocasnice și nu ai cu ce să le aduci acasă? Sau ai marfă de trimis în alt județ? Ajungem rapid și în siguranță.</p>
+  <div class="cta-group">
+    <a href="tel:0742521689" class="btn btn-call">📞 Sună Acum: 0742 521 689</a>
+    <button type="button" onclick="deschideWaSimplu('Transport Marfă')" class="btn btn-wa">💬 Cere Preț pe WhatsApp</button>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Ce Transportăm Cel Mai Des?</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-body">
+        <h3>🛒 Ridicare din Magazine</h3>
+        <p>Preluăm și transportăm cumpărături voluminoase de la Dedeman, Leroy Merlin, Ikea, Altex sau alte magazine direct la ușa ta.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>📦 Transport Național</h3>
+        <p>Efectuăm curse dedicate din Oradea către orice oraș din țară (Cluj, București, Timișoara, Brașov, Iași etc.) sau retur.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>🏗️ Materiale & Paleți</h3>
+        <p>Transportăm marfă paletizată, cutii, utilaje ușoare sau materiale de construcții ambalate, cu ancorare sigură în dubă.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="cere-oferta">
+  <h2 class="section-title">Cere Ofertă de Transport pe WhatsApp</h2>
+  <div class="form-box">
+    <form onsubmit="trimiteFormular(event)">
+      <div class="form-group">
+        <label for="serviciu">Serviciu ales</label>
+        <input type="text" id="serviciu" value="Transport marfă (Oradea / Național)" readonly style="background:#f1f5f9;">
+      </div>
+      <div class="form-group">
+        <label for="ruta">Punct de încărcare și destinație</label>
+        <input type="text" id="ruta" placeholder="Ex: Dedeman Oradea -> Sânmartin sau Oradea -> Cluj-Napoca" required>
+      </div>
+      <div class="form-group">
+        <label for="etaj">Dorești și manipulare la etaj sau doar transport?</label>
+        <input type="text" id="etaj" placeholder="Ex: Doar transport până în fața blocului / Urcat la etajul 2" required>
+      </div>
+      <div class="form-group">
+        <label for="detalii">Ce marfă trebuie transportată și ce dimensiuni/greutate are?</label>
+        <textarea id="detalii" placeholder="Ex: O combină frigorifică înaltă de 2 metri și o mașină de spălat..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-wa" style="width: 100%; justify-content: center; font-size: 1.1rem;">
+        📲 Trimite Detaliile pe WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p><strong>MutăriFrumoase.ro</strong> – Oradea & Național</p>
+  <p style="margin: 10px 0;">
+    Telefon: <a href="tel:0742521689">0742 521 689</a> | 
+    Email: <a href="mailto:cartis_adrian@yahoo.com">cartis_adrian@yahoo.com</a>
+  </p>
+  <p style="font-size: 0.85rem;">© 2026 Mutări Frumoase. Toate drepturile rezervate.</p>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:0742521689" class="mb-call">📞 Sună Acum</a>
+  <a href="#" onclick="deschideWaSimplu('Transport Marfă'); return false;" class="mb-wa">💬 WhatsApp</a>
+</div>
+
+<script>
+function deschideWaSimplu(serv) {
+  const txt = encodeURIComponent('Bună ziua! Doresc detalii și preț pentru: ' + serv);
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + txt, '_blank');
+}
+
+function trimiteFormular(e) {
+  e.preventDefault();
+  const serviciu = document.getElementById('serviciu').value;
+  const ruta = document.getElementById('ruta').value;
+  const etaj = document.getElementById('etaj').value;
+  const detalii = document.getElementById('detalii').value;
+
+  const mesaj = 'Bună ziua! Doresc o ofertă de pe MutariFrumoase.ro:%0A%0A' +
+                '*Serviciu:* ' + encodeURIComponent(serviciu) + '%0A' +
+                '*Ruta:* ' + encodeURIComponent(ruta) + '%0A' +
+                '*Manipulare/Etaj:* ' + encodeURIComponent(etaj) + '%0A' +
+                '*Marfă:* ' + encodeURIComponent(detalii);
+
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + mesaj, '_blank');
+}
+</script>
+
+</body>
+</html>

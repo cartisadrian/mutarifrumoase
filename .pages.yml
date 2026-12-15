@@ -1,0 +1,25 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: poze_principale
+    label: Pozele de pe site
+    type: file
+    path: images
+  - name: pagina_acasa
+    label: Pagina Principală (Cod/Text)
+    type: file
+    path: index.html
+  - name: pagina_mutari
+    label: Pagina Mutări
+    type: file
+    path: mutari.html
+  - name: pagina_transport
+    label: Pagina Transport Marfă
+    type: file
+    path: transport.html
+  - name: pagina_debarasare
+    label: Pagina Debarasare
+    type: file
+    path: debarasare.html
