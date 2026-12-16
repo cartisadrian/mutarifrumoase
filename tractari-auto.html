@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tractări Auto Oradea & Național Non-Stop | MutăriFrumoase.ro</title>
+  <meta name="description" content="Tractări auto pe platformă în Oradea, județul Bihor și oriunde în țară. Intervenție rapidă pentru autoturisme defecte sau avariate. Sună la 0742 521 689.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Mutări Frumoase Oradea"></a>
+    <nav>
+      <a href="index.html">Acasă</a>
+      <a href="mutari.html">Mutări</a>
+      <a href="transport.html">Transport Marfă</a>
+      <a href="debarasare.html">Debarasare</a>
+      <a href="transfer-aeroport.html">Transfer Aeroport</a>
+      <a href="tractari-auto.html" class="active">Tractări Auto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Tractări Auto pe Platformă în Oradea și Oriunde în Țară</h1>
+  <p>Intervenim prompt dacă ai rămas în pană, ai avut un incident rutier sau vrei să transporți un autoturism către service ori alt oraș.</p>
+  <div class="cta-group">
+    <a href="tel:0742521689" class="btn btn-call">📞 Urgențe Tractări: 0742 521 689</a>
+    <button type="button" onclick="deschideWaSimplu('Tractări Auto')" class="btn btn-wa">💬 Trimite Locația pe WhatsApp</button>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Cum Te Putem Ajuta?</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-body">
+        <h3>🚨 Tractări Autoturisme & SUV</h3>
+        <p>Transportăm pe platformă autoturisme defecte, avariate sau neînmatriculate în Oradea, județul Bihor și pe orice rută națională.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>🔧 Transport la Service / ITP</h3>
+        <p>Ducem mașina în siguranță la service-ul ales de tine, la RAR sau la stația ITP, cu încărcare și ancorare profesională.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>⚡ Intervenție Rapidă</h3>
+        <p>Ajungem în cel mai scurt timp în Oradea și împrejurimi (Borș, Sânmartin, Oșorhei, Paleu, Nojorid) pentru a te scoate din impas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="cere-oferta">
+  <h2 class="section-title">Cere Asistență sau Preț Tractare pe WhatsApp</h2>
+  <div class="form-box">
+    <form onsubmit="trimiteFormular(event)">
+      <div class="form-group">
+        <label for="serviciu">Serviciu ales</label>
+        <input type="text" id="serviciu" value="Tractări Auto pe Platformă" readonly style="background:#f1f5f9;">
+      </div>
+      <div class="form-group">
+        <label for="ruta">Unde se află mașina și unde trebuie dusă?</label>
+        <input type="text" id="ruta" placeholder="Ex: Oradea, Calea Borșului -> Service Nufărul" required>
+      </div>
+      <div class="form-group">
+        <label for="etaj">Modelul mașinii și starea roților (se învârt / blocate?)</label>
+        <input type="text" id="etaj" placeholder="Ex: VW Passat, roțile se învârt normal / cutie automată" required>
+      </div>
+      <div class="form-group">
+        <label for="detalii">Detalii suplimentare (problemă tehnică, urgență)</label>
+        <textarea id="detalii" placeholder="Ex: Nu mai pornește motorul, am nevoie de transport astăzi..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-wa" style="width: 100%; justify-content: center; font-size: 1.1rem;">
+        📲 Trimite Detaliile pe WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p><strong>MutăriFrumoase.ro</strong> – Oradea & Național</p>
+  <p style="margin: 10px 0;">
+    Telefon: <a href="tel:0742521689">0742 521 689</a> | 
+    Email: <a href="mailto:cartis_adrian@yahoo.com">cartis_adrian@yahoo.com</a>
+  </p>
+  <p style="font-size: 0.85rem;">© 2026 Mutări Frumoase. Toate drepturile rezervate.</p>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:0742521689" class="mb-call">📞 Sună Acum</a>
+  <a href="#" onclick="deschideWaSimplu('Tractări Auto'); return false;" class="mb-wa">💬 WhatsApp</a>
+</div>
+
+<script>
+function deschideWaSimplu(serv) {
+  const txt = encodeURIComponent('Bună ziua! Am nevoie de tractare auto: ' + serv);
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + txt, '_blank');
+}
+
+function trimiteFormular(e) {
+  e.preventDefault();
+  const serviciu = document.getElementById('serviciu').value;
+  const ruta = document.getElementById('ruta').value;
+  const etaj = document.getElementById('etaj').value;
+  const detalii = document.getElementById('detalii').value;
+
+  const mesaj = 'Bună ziua! Doresc o ofertă de pe MutariFrumoase.ro:%0A%0A' +
+                '*Serviciu:* ' + encodeURIComponent(serviciu) + '%0A' +
+                '*Ruta:* ' + encodeURIComponent(ruta) + '%0A' +
+                '*Auto/Stare:* ' + encodeURIComponent(etaj) + '%0A' +
+                '*Detalii:* ' + encodeURIComponent(detalii);
+
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + mesaj, '_blank');
+}
+</script>
+
+</body>
+</html>
