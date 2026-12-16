@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mutări Frumoase | Mutări, Transport Marfă și Debarasare Oradea & Național</title>
-  <meta name="description" content="Servicii profesionale de mutări mobilă, transport marfă în Oradea și oriunde în țară și debarasare în Oradea. Sună acum la 0742 521 689!">
+  <title>Mutări Frumoase | Mutări, Transport Marfă, Debarasare, Transfer Aeroport & Tractări Auto</title>
+  <meta name="description" content="Servicii profesionale în Oradea și național: mutări mobilă, transport marfă, debarasare, transfer aeroport și tractări auto. Sună acum la 0742 521 689!">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,8 +12,8 @@
 <header>
   <div class="nav-container">
     <a href="index.html" class="logo"><img src="images/logo.png" alt="Mutări Frumoase Oradea"></a>
-        <nav>
-      <a href="index.html">Acasă</a>
+    <nav>
+      <a href="index.html" class="active">Acasă</a>
       <a href="mutari.html">Mutări</a>
       <a href="transport.html">Transport Marfă</a>
       <a href="debarasare.html">Debarasare</a>
@@ -24,11 +24,11 @@
 </header>
 
 <section class="hero">
-  <h1>Mutări fără stres, Transport Marfă și Debarasare Rapidă</h1>
-  <p>Operăm în Oradea și oriunde în România. Manipulare atentă, mașini curate și prețuri corecte stabilite transparent înainte de lucrare.</p>
+  <h1>Mutări fără stres, Transport Marfă, Debarasare, Transfer Aeroport & Tractări Auto</h1>
+  <p>Operăm în Oradea și oriunde în România. Echipă serioasă, mașini curate și prețuri corecte stabilite transparent înainte de lucrare.</p>
   <div class="cta-group">
     <a href="tel:0742521689" class="btn btn-call">📞 Sună Acum: 0742 521 689</a>
-    <a href="https://wa.me/40742521689" target="_blank" class="btn btn-wa">💬 Scrie pe WhatsApp</a>
+    <button type="button" onclick="deschideWaSimplu('Informații generale')" class="btn btn-wa">💬 Scrie pe WhatsApp</button>
   </div>
 </section>
 
@@ -40,7 +40,7 @@
       <img src="images/mutari.jpg" alt="Mutări mobilă Oradea și în țară">
       <div class="card-body">
         <h3>Mutări Locuințe & Firme</h3>
-        <p>Mutăm apartamente, case și sedii de firmă în Oradea sau oriunde în țară. Manipulare cu grijă de la etaj până la noua locație.</p>
+        <p>Mutăm apartamente, case și sedii de firmă în Oradea sau oriunde în țară. Manipulare cu grijă, huse de protecție și hamuri profesionale.</p>
         <a href="mutari.html" class="card-link">Vezi detalii despre mutări →</a>
       </div>
     </div>
@@ -63,8 +63,27 @@
       </div>
     </div>
 
+    <div class="card">
+      <img src="images/aeroport.jpg" alt="Transfer aeroport și transport persoane Oradea">
+      <div class="card-body">
+        <h3>Transfer Aeroport & Persoane</h3>
+        <p>Transfer privat și punctual din Oradea către aeroporturile din Debrecen, Budapesta, Cluj, Timișoara sau alte destinații.</p>
+        <a href="transfer-aeroport.html" class="card-link">Vezi detalii transfer aeroport →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/tractari.jpg" alt="Tractări auto pe platformă Oradea">
+      <div class="card-body">
+        <h3>Tractări Auto pe Platformă</h3>
+        <p>Asistență rutieră și transport pe platformă pentru autoturisme defecte sau avariate în Oradea, Bihor și oriunde în țară.</p>
+        <a href="tractari-auto.html" class="card-link">Vezi detalii tractări auto →</a>
+      </div>
+    </div>
+
   </div>
 </section>
+
 <section class="container">
   <h2 class="section-title">Galerie Lucrări Recente</h2>
   <div class="gallery-grid">
@@ -80,7 +99,7 @@
 <section class="container" id="cere-oferta">
   <h2 class="section-title">Cere o Ofertă Rapidă pe WhatsApp</h2>
   <div class="form-box">
-    <form id="whatsappForm" onsubmit="trimiteWhatsApp(event)">
+    <form id="whatsappForm" onsubmit="trimiteFormularWhatsApp(event)">
       
       <div class="form-group">
         <label for="serviciu">Ce serviciu dorești?</label>
@@ -88,22 +107,24 @@
           <option value="Mutare locuință / firmă">Mutare locuință / firmă</option>
           <option value="Transport marfă">Transport marfă (Oradea / Național)</option>
           <option value="Debarasare (Oradea)">Debarasare mobilă / obiecte (Oradea)</option>
+          <option value="Transfer Aeroport / Transport Persoane">Transfer Aeroport / Transport Persoane</option>
+          <option value="Tractări Auto pe Platformă">Tractări Auto pe Platformă</option>
         </select>
       </div>
 
       <div class="form-group">
-        <label for="ruta">Localitatea / Ruta (ex: Oradea - Oradea sau Oradea - Cluj)</label>
-        <input type="text" id="ruta" placeholder="Ex: Oradea, cartier Rogerius -> Nufărul" required>
+        <label for="ruta">Localitatea / Ruta (ex: Oradea - Oradea sau Oradea - Budapesta)</label>
+        <input type="text" id="ruta" placeholder="Ex: Oradea, Rogerius -> Nufărul / Aeroport" required>
       </div>
 
       <div class="form-group">
-        <label for="etaj">Etaj și acces lift (plecare / sosire)</label>
-        <input type="text" id="etaj" placeholder="Ex: Etaj 3 fără lift -> Casă parter" required>
+        <label for="etaj">Etaj și acces lift / Data & Ora / Model auto</label>
+        <input type="text" id="etaj" placeholder="Ex: Etaj 3 fără lift / 3 persoane / VW Passat" required>
       </div>
 
       <div class="form-group">
-        <label for="detalii">Ce conține lucrarea? (obiecte, mobilier, cantitate)</label>
-        <textarea id="detalii" placeholder="Ex: Canapea extensibilă, frigider, mașină de spălat și aproximativ 10 cutii..." required></textarea>
+        <label for="detalii">Ce conține lucrarea / solicitarea?</label>
+        <textarea id="detalii" placeholder="Descrie pe scurt obiectele, bagajele sau problema auto..." required></textarea>
       </div>
 
       <button type="submit" class="btn btn-wa" style="width: 100%; justify-content: center; font-size: 1.1rem;">
@@ -124,11 +145,16 @@
 
 <div class="mobile-bar">
   <a href="tel:0742521689" class="mb-call">📞 Sună Acum</a>
-  <a href="https://wa.me/40742521689" target="_blank" class="mb-wa">💬 WhatsApp</a>
+  <a href="#" onclick="deschideWaSimplu('Informații'); return false;" class="mb-wa">💬 WhatsApp</a>
 </div>
 
 <script>
-function trimiteWhatsApp(e) {
+function deschideWaSimplu(serv) {
+  const txt = encodeURIComponent('Bună ziua! Doresc detalii și preț de pe MutariFrumoase.ro pentru: ' + serv);
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + txt, '_blank');
+}
+
+function trimiteFormularWhatsApp(e) {
   e.preventDefault();
   const serviciu = document.getElementById('serviciu').value;
   const ruta = document.getElementById('ruta').value;
@@ -138,10 +164,10 @@ function trimiteWhatsApp(e) {
   const mesaj = 'Bună ziua! Doresc o ofertă de pe site-ul MutariFrumoase.ro:%0A%0A' +
                 '*Serviciu:* ' + encodeURIComponent(serviciu) + '%0A' +
                 '*Ruta/Zona:* ' + encodeURIComponent(ruta) + '%0A' +
-                '*Etaj/Lift:* ' + encodeURIComponent(etaj) + '%0A' +
-                '*Conținut lucrare:* ' + encodeURIComponent(detalii);
+                '*Detalii extra:* ' + encodeURIComponent(etaj) + '%0A' +
+                '*Conținut solicitare:* ' + encodeURIComponent(detalii);
 
-window.open('https://' + 'wa.me/' + '40742521689?text=' + mesaj, '_blank');
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + mesaj, '_blank');
 }
 </script>
 
