@@ -45,6 +45,11 @@ nav a:hover, nav a.active { color: var(--accent); }
 .card h3 { color: var(--primary); margin-bottom: 10px; font-size: 1.3rem; }
 .card p { color: var(--text-muted); margin-bottom: 20px; flex-grow: 1; }
 .card-link { color: var(--accent); font-weight: 700; text-decoration: none; }
+/* Galerie Lucrări Recente */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; }
+.gallery-item { border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); background: var(--white); aspect-ratio: 4 / 3; }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 0.3s; display: block; }
+.gallery-item img:hover { transform: scale(1.04); }
 
 /* Formular WhatsApp */
 .form-box { background: var(--white); max-width: 650px; margin: 0 auto; padding: 35px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border-top: 5px solid var(--accent); }
