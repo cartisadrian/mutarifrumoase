@@ -8,7 +8,7 @@ content:
     type: file
     path: images
   - name: pagina_acasa
-    label: Pagina Principală (Cod/Text)
+    label: Pagina Principală
     type: file
     path: index.html
   - name: pagina_mutari
@@ -18,6 +18,20 @@ content:
   - name: pagina_transport
     label: Pagina Transport Marfă
     type: file
+    path: transport.html
+  - name: pagina_debarasare
+    label: Pagina Debarasare
+    type: file
+    path: debarasare.html
+  - name: pagina_aeroport
+    label: Pagina Transfer Aeroport & Transport Persoane
+    type: file
+    path: transfer-aeroport.html
+  - name: pagina_tractari
+    label: Pagina Tractări Auto
+    type: file
+    path: tractari-auto.html
+
     path: transport.html
   - name: pagina_debarasare
     label: Pagina Debarasare
