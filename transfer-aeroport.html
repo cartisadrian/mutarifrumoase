@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transfer Aeroport & Transport Persoane Oradea | MutăriFrumoase.ro</title>
+  <meta name="description" content="Transfer privat la aeroport (Oradea, Debrecen, Budapesta, Cluj, Timișoara) și transport persoane confortabil și punctual. Sună la 0742 521 689.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Mutări Frumoase Oradea"></a>
+    <nav>
+      <a href="index.html">Acasă</a>
+      <a href="mutari.html">Mutări</a>
+      <a href="transport.html">Transport Marfă</a>
+      <a href="debarasare.html">Debarasare</a>
+      <a href="transfer-aeroport.html" class="active">Transfer Aeroport</a>
+      <a href="tractari-auto.html">Tractări Auto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Transfer Aeroport & Transport Persoane</h1>
+  <p>Călătorii sigure, punctuale și confortabile din Oradea către orice aeroport din regiune (Debrecen, Budapesta, Cluj-Napoca, Timișoara) sau destinație din țară.</p>
+  <div class="cta-group">
+    <a href="tel:0742521689" class="btn btn-call">📞 Sună Acum: 0742 521 689</a>
+    <button type="button" onclick="deschideWaSimplu('Transfer Aeroport / Transport Persoane')" class="btn btn-wa">💬 Rezervă pe WhatsApp</button>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Servicii de Transport Persoane</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-body">
+        <h3>✈️ Transfer Aeroporturi</h3>
+        <p>Preluare direct de la adresa ta din Oradea și transport la timp către aeroporturile din Debrecen, Budapesta, Cluj, Timișoara sau Oradea.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>🧳 Spațiu Generos pentru Bagaje</h3>
+        <p>Mașini curate, climatizate și încăpătoare, ideale pentru familii, grupuri mici sau călători cu bagaje voluminoase.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <h3>🕒 Punctualitate Non-Stop</h3>
+        <p>Ne adaptăm programului tău de zbor, indiferent dacă plecarea sau aterizarea este dimineața devreme sau în timpul nopții.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="cere-oferta">
+  <h2 class="section-title">Rezervă Transferul pe WhatsApp</h2>
+  <div class="form-box">
+    <form onsubmit="trimiteFormular(event)">
+      <div class="form-group">
+        <label for="serviciu">Serviciu ales</label>
+        <input type="text" id="serviciu" value="Transfer Aeroport / Transport Persoane" readonly style="background:#f1f5f9;">
+      </div>
+      <div class="form-group">
+        <label for="ruta">Ruta (ex: Oradea -> Aeroport Budapesta)</label>
+        <input type="text" id="ruta" placeholder="Ex: Oradea -> Aeroport Debrecen / Budapesta / Cluj" required>
+      </div>
+      <div class="form-group">
+        <label for="etaj">Data, ora plecării / aterizării și numărul de persoane</label>
+        <input type="text" id="etaj" placeholder="Ex: 20 Decembrie, ora 04:30, 3 persoane + 3 trolere" required>
+      </div>
+      <div class="form-group">
+        <label for="detalii">Alte detalii (număr zbor, scaun copil, dus-întors)</label>
+        <textarea id="detalii" placeholder="Ex: Dorim preluare de la adresă și retur peste 5 zile..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-wa" style="width: 100%; justify-content: center; font-size: 1.1rem;">
+        📲 Trimite Rezervarea pe WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p><strong>MutăriFrumoase.ro</strong> – Oradea & Național</p>
+  <p style="margin: 10px 0;">
+    Telefon: <a href="tel:0742521689">0742 521 689</a> | 
+    Email: <a href="mailto:cartis_adrian@yahoo.com">cartis_adrian@yahoo.com</a>
+  </p>
+  <p style="font-size: 0.85rem;">© 2026 Mutări Frumoase. Toate drepturile rezervate.</p>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:0742521689" class="mb-call">📞 Sună Acum</a>
+  <a href="#" onclick="deschideWaSimplu('Transfer Aeroport'); return false;" class="mb-wa">💬 WhatsApp</a>
+</div>
+
+<script>
+function deschideWaSimplu(serv) {
+  const txt = encodeURIComponent('Bună ziua! Doresc detalii și preț pentru: ' + serv);
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + txt, '_blank');
+}
+
+function trimiteFormular(e) {
+  e.preventDefault();
+  const serviciu = document.getElementById('serviciu').value;
+  const ruta = document.getElementById('ruta').value;
+  const etaj = document.getElementById('etaj').value;
+  const detalii = document.getElementById('detalii').value;
+
+  const mesaj = 'Bună ziua! Doresc o ofertă de pe MutariFrumoase.ro:%0A%0A' +
+                '*Serviciu:* ' + encodeURIComponent(serviciu) + '%0A' +
+                '*Ruta:* ' + encodeURIComponent(ruta) + '%0A' +
+                '*Data/Persoane:* ' + encodeURIComponent(etaj) + '%0A' +
+                '*Detalii:* ' + encodeURIComponent(detalii);
+
+  window.open('https://' + 'wa.me/' + '40742521689?text=' + mesaj, '_blank');
+}
+</script>
+
+</body>
+</html>
