@@ -3,10 +3,6 @@ media:
   output: /images
 
 content:
-  - name: poze_principale
-    label: Pozele de pe site
-    type: file
-    path: images
   - name: pagina_acasa
     label: Pagina Principală
     type: file
@@ -32,8 +28,3 @@ content:
     type: file
     path: tractari-auto.html
 
-    path: transport.html
-  - name: pagina_debarasare
-    label: Pagina Debarasare
-    type: file
-    path: debarasare.html
