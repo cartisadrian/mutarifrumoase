@@ -27,4 +27,9 @@ content:
     label: Pagina Tractări Auto
     type: file
     path: tractari-auto.html
+  - name: pagina_gdpr
+    label: Politica de Confidențialitate (GDPR)
+    type: file
+    path: confidentialitate.html
+
 
